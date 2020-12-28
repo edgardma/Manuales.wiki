@@ -1,1 +1,1 @@
-Welcome to the Manuales wiki!
+Wiki para registrar conceptos diversos
